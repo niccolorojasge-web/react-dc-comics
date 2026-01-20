@@ -1,0 +1,30 @@
+* {
+padding: 0;
+margin: 0%;
+}
+a{
+  text-decoration: none;
+  color: grey;
+}
+.navbar{
+  
+    margin-right: 40px;
+    color: grey;
+    text-align: end;
+    margin-top: 4rem;
+}
+.img{
+  margin-left: 5rem;
+  margin-top: 15px;
+}
+.header{
+  display: flex;
+  justify-content: space-between;
+}
+.jumbotron{
+  width: 100%;
+  height: 300px;
+  background-size: cover;
+  margin-top: 20px;
+}
+
